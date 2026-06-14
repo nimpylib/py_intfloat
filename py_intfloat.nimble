@@ -23,7 +23,7 @@ template pylib(x, ver) =
            else: pylibPre & x
 
 pylib "py_version", " ^= 0.1.0"
-pylib "intobject", " ^= 0.1.3"
+pylib "intobject", " ^= 0.1.4"
 pylib "float_utils", " ^= 0.1.1"
 pylib "pysimperr", " ^= 0.1.0"
 pylib "float_utils", " ^= 0.1.1"
